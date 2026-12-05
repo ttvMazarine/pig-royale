@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a42c31fb7e8743429cf8e610a83b0873, type: 3}
+  m_Name: PigUltimateSettings
+  m_EditorClassIdentifier: 
+  charge:
+    passiveChargeSeconds: 60
+    chargePercentPerDamage: 0.35
+    chargePercentPerKill: 25
+  downed:
+    enabledInTeamModes: 1
+    downedHealth: 100
+    bleedOutSeconds: 30
+    crawlSpeedMultiplier: 0.3
+    reviveHoldSeconds: 4
+    reviveRange: 2.5
+    reviveHealth: 30
+  satelliteStrike:
+    displayName: SATELLITE STRIKE
+    markRange: 80
+    markDuration: 6
+    maxAimRange: 80
+    warningDelay: 1.5
+    damage: 60
+    radius: 8
+    knockbackForce: 20
+    activationSoundRange: 90
+  heavensHalo:
+    displayName: HEAVEN'S HALO
+    radius: 10
+    duration: 6
+    healPerSecond: 6
+    damageReduction: 0.3
+    lethalSaveHP: 1
+    reviveDelaySeconds: 1.5
+    reviveHealth: 50
+    activationSoundRange: 70
+  tsunami:
+    displayName: TSUNAMI
+    windupSeconds: 1
+    rootDuringWindup: 1
+    width: 18
+    waveHeight: 4.5
+    jumpClearHeight: 2.4
+    speed: 22
+    travelDistance: 40
+    damage: 25
+    knockbackForce: 45
+    allySpeedBoostMultiplier: 1.35
+    allySpeedBoostDuration: 3
+    activationSoundRange: 80
+  untouchable:
+    displayName: UNTOUCHABLE
+    duration: 7
+    damageReduction: 0.4
+    moveSpeedBonus: 0.2
+    tackleKnockbackMultiplier: 2
+    squadAuraRadius: 8
+    squadDamageReduction: 0.2
+    activationSoundRange: 70
+  demolitionDerby:
+    displayName: DEMOLITION DERBY
+    duration: 6
+    driveSpeed: 18
+    turnRateDegrees: 70
+    ramDamage: 35
+    ramLaunchForce: 30
+    ramHitRadius: 2.6
+    ramRehitCooldown: 0.8
+    wallStunSeconds: 1
+    fireTrailDamagePerSecond: 6
+    fireTrailLifetime: 3
+    fireTrailSpawnInterval: 0.25
+    fireTrailRadius: 1.6
+    hoodRideBoardRange: 3
+    hoodRideHoldSeconds: 0.5
+    activationSoundRange: 80
+  whiteout:
+    displayName: WHITEOUT
+    radius: 15
+    duration: 6
+    enemySlowMultiplier: 0.45
+    enemyDamagePerSecond: 5
+    endFreezeSeconds: 1
+    enemyVisionWhiteout: 0.6
+    allyFrostArmorReduction: 0.25
+    activationSoundRange: 80
+  showdown:
+    displayName: SHOWDOWN
+    searchRange: 30
+    duration: 6
+    startRadius: 12
+    endRadius: 6
+    sheriffDamageBonus: 0.1
+    lassoPullForce: 22
+    activationSoundRange: 80
+  jackOBarrage:
+    displayName: "JACK-O'-BARRAGE"
+    bombCount: 6
+    fireDuration: 3
+    damagePerBomb: 18
+    blastRadius: 4.5
+    fuseSeconds: 1.5
+    scatterRadius: 4
+    maxAimRange: 45
+    selfSlowMultiplier: 0.5
+    vulnerabilityBonus: 0.15
+    vulnerabilityDuration: 4
+    activationSoundRange: 70
+  siegeMode:
+    displayName: SIEGE MODE
+    duration: 7
+    fireRateMultiplier: 2
+    range: 70
+    frontDamageReduction: 0.25
+    frontConeDegrees: 120
+    squadRadius: 6
+    squadDamageReduction: 0.2
+    activationSoundRange: 70
+    firstPersonCamera: 1

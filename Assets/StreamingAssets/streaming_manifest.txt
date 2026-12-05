@@ -1,0 +1,33 @@
+stamp=1.0.0-639282182621432950
+Abilities/Celestial angel pig ability.glb	860756
+Abilities/Force field.fbx	221616
+Abilities/angry pig.fbx	5672844
+Abilities/shaded.png	4734755
+Avatars/AppleRocket.png	15730
+Avatars/BellySlam.png	11635
+Avatars/BlizzardSlam.png	16365
+Avatars/DivineAscent.png	19051
+Avatars/HostileTakeover.png	15270
+Avatars/NitroRam.png	12902
+Avatars/PumpkinBomb.png	10757
+Avatars/TidalBubble.png	22193
+Avatars/WildWestLasso.png	10173
+Models/67pig.fbx	6984252
+Models/67pig.png	5960803
+Models/Angel_pig.fbx	6778844
+Models/Car_pig.glb	7048112
+Models/Chrismas_pig.fbx	7829724
+Models/Cowboy_pig.fbx	6442956
+Models/Halloween_pig.glb	6616208
+Models/WarPig.fbx	6426252
+Models/WarPig_override.png	4989164
+Models/Warpig.png	5334245
+Models/aqua_pig.fbx	7289356
+Models/aqua_pig.png	6161284
+Models/boss_pig.fbx	5864700
+Models/boss_pig.png	4852651
+Models/shaded.png	4012207
+Models/shaded_pig.glb	4763432
+battle_bus.glb	31411916
+landscape_forest__mountains.glb	23790916
+live_patch.json	4797

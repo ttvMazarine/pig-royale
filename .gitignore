@@ -1,0 +1,38 @@
+# Unity import cache and workstation state
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Local builds, backups, and scratch files
+/[Bb]uild/
+/[Bb]uilds/
+/Backup_*/
+/.local/
+/.utmp/
+
+# IDE files and generated artifacts
+/.idea/
+/.vs/
+/.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.unityproj
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
+.DS_Store
+__pycache__/
+
+# Optional locally licensed fonts
+/Assets/Fonts/BurbankBigCondensed-Black.otf*
+/Assets/Fonts/FortniteFont.ttf*
+/Assets/Resources/BurbankBigCondensed-Black.otf*
+/Assets/Resources/FortniteFont.ttf*

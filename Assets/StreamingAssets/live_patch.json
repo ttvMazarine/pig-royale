@@ -1,0 +1,162 @@
+{
+    "patchVersion": 358,
+    "buildTimestamp": "2026-10-21 12:17:24",
+    "dllHash": "C692C00414F2",
+    "dllSignature": "LJpmxuPhLlgf7kC/H6hNTMTbIwNo1pzR5rE6uj1klXjemVG2fQHNXmxir8wK/J3rVpPmHHb3MqP0Qldkzl/HljM9/IrG9TnzRO5A18tNWROplBaKa1aVGEijd5s2u9+wsmhC1Jy1BrxGtjXoL3n4lp+48zRclHw/n9WF5gM22YBQvcqCAZMri+AfakfMIMy3jcx8Vos7lGfyfQkFf5HNLYMTJF7rUZA6V//AKGdclPHpC0cvYI4DnIA2W4maUk1rWDwBYlvvRcbejDUVdxpwfn6ZsURL4A4HjLuj8s8PpX2x9zbXAPTloVq9wJnbPSo73L7P0S+V1umhOi0GlTw1nw==",
+    "updateManifestUrl": "",
+    "dllUrl": "",
+    "announcementBanner": "3 NEW PIGS READY -- Cowboy, Holiday, and Angel Pigs Added!",
+    "assets": [
+        {
+            "relativePath": "Models/67pig.fbx",
+            "hash": "SZ_6984252",
+            "size": 6984252
+        },
+        {
+            "relativePath": "Models/67pig.png",
+            "hash": "SZ_5960803",
+            "size": 5960803
+        },
+        {
+            "relativePath": "Models/Angel_pig.fbx",
+            "hash": "SZ_6778844",
+            "size": 6778844
+        },
+        {
+            "relativePath": "Models/Car_pig.glb",
+            "hash": "SZ_7048112",
+            "size": 7048112
+        },
+        {
+            "relativePath": "Models/Chrismas_pig.fbx",
+            "hash": "SZ_7829724",
+            "size": 7829724
+        },
+        {
+            "relativePath": "Models/Cowboy_pig.fbx",
+            "hash": "SZ_6442956",
+            "size": 6442956
+        },
+        {
+            "relativePath": "Models/Halloween_pig.glb",
+            "hash": "SZ_6616208",
+            "size": 6616208
+        },
+        {
+            "relativePath": "Models/WarPig.fbx",
+            "hash": "SZ_6426252",
+            "size": 6426252
+        },
+        {
+            "relativePath": "Models/WarPig_override.png",
+            "hash": "SZ_4989164",
+            "size": 4989164
+        },
+        {
+            "relativePath": "Models/Warpig.png",
+            "hash": "SZ_5334245",
+            "size": 5334245
+        },
+        {
+            "relativePath": "Models/aqua_pig.fbx",
+            "hash": "SZ_7289356",
+            "size": 7289356
+        },
+        {
+            "relativePath": "Models/aqua_pig.png",
+            "hash": "SZ_6161284",
+            "size": 6161284
+        },
+        {
+            "relativePath": "Models/boss_pig.fbx",
+            "hash": "SZ_5864700",
+            "size": 5864700
+        },
+        {
+            "relativePath": "Models/boss_pig.png",
+            "hash": "SZ_4852651",
+            "size": 4852651
+        },
+        {
+            "relativePath": "Models/shaded.png",
+            "hash": "SZ_4012207",
+            "size": 4012207
+        },
+        {
+            "relativePath": "Models/shaded_pig.glb",
+            "hash": "SZ_4763432",
+            "size": 4763432
+        },
+        {
+            "relativePath": "Abilities/Celestial angel pig ability.glb",
+            "hash": "SZ_860756",
+            "size": 860756
+        },
+        {
+            "relativePath": "Abilities/Force field.fbx",
+            "hash": "9CE6001A2CF1",
+            "size": 221616
+        },
+        {
+            "relativePath": "Abilities/angry pig.fbx",
+            "hash": "SZ_5672844",
+            "size": 5672844
+        },
+        {
+            "relativePath": "Abilities/shaded.png",
+            "hash": "SZ_4734755",
+            "size": 4734755
+        },
+        {
+            "relativePath": "Avatars/AppleRocket.png",
+            "hash": "4C98DE17208B",
+            "size": 15730
+        },
+        {
+            "relativePath": "Avatars/BellySlam.png",
+            "hash": "94E0927215FB",
+            "size": 11635
+        },
+        {
+            "relativePath": "Avatars/BlizzardSlam.png",
+            "hash": "96F517FEFA13",
+            "size": 16365
+        },
+        {
+            "relativePath": "Avatars/DivineAscent.png",
+            "hash": "A1FE9DFB80C7",
+            "size": 19051
+        },
+        {
+            "relativePath": "Avatars/HostileTakeover.png",
+            "hash": "6B7AAFE19B39",
+            "size": 15270
+        },
+        {
+            "relativePath": "Avatars/NitroRam.png",
+            "hash": "0F7649203350",
+            "size": 12902
+        },
+        {
+            "relativePath": "Avatars/PumpkinBomb.png",
+            "hash": "EB7F4DCC54D7",
+            "size": 10757
+        },
+        {
+            "relativePath": "Avatars/TidalBubble.png",
+            "hash": "A8D5A482F7FF",
+            "size": 22193
+        },
+        {
+            "relativePath": "Avatars/WildWestLasso.png",
+            "hash": "F55992072B7B",
+            "size": 10173
+        }
+    ],
+    "moveSpeedMultiplier": 1.0,
+    "tackleDamageMultiplier": 1.0,
+    "tackleCooldownMultiplier": 1.0,
+    "abilityCooldownMultiplier": 1.0,
+    "jumpForceMultiplier": 1.0,
+    "gravityMultiplier": 1.0
+}
